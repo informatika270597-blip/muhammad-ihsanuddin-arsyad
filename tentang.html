@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tentang Kami | BeritaKita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tentang">
+<header id="header">
+  <div class="wrap bar">
+   <a class="logo" href="index.html">Berita<b>Kita</b></a>
+   <nav id="nav">
+    <a href="index.html">Beranda</a>
+    <a href="kategori.html">Kategori</a>
+    <a href="simpan.html">Tersimpan</a>
+    <a href="tentang.html" class="aktif">Tentang Kami</a>
+   </nav>
+   <a class="btn" href="tentang.html#kontak">Hubungi</a>
+   <button id="tema" class="ikon" aria-label="Ganti mode gelap/terang">&#9680;</button>
+   <button id="burger" class="ikon" aria-label="Buka menu">&#9776;</button>
+  </div>
+</header>
+<main class="wrap">
+ <p class="sub">BeritaKita</p>
+ <h1 class="besar" data-teks="Tentang">Tentang Kami</h1>
+ <section class="statistik">
+  <div class="stat"><b class="angka" data-k="artikel">0</b><small>Artikel</small></div>
+  <div class="stat"><b class="angka" data-k="kategori">0</b><small>Kategori</small></div>
+  <div class="stat"><b class="angka" data-k="dibaca">0</b><small>Total dibaca</small></div>
+  <div class="stat"><b class="angka" data-k="tim">0</b><small>Anggota redaksi</small></div>
+ </section>
+ <section class="dua">
+  <div class="box">
+   <h2>Siapa kami</h2>
+   <p>BeritaKita adalah portal berita digital buatan siswa Kelas 11 yang menyajikan kabar teknologi, pendidikan, olahraga, lingkungan, kesehatan, dan budaya dengan bahasa yang mudah dipahami.</p>
+   <h2>Visi</h2><p>Menjadi sumber informasi yang akurat dan menarik bagi pelajar.</p>
+   <h2>Misi</h2><p>Menyajikan berita yang benar, memudahkan pencarian informasi, dan mengajak pembaca berpikir kritis.</p>
+  </div>
+  <div class="box">
+   <h2>Hubungi redaksi</h2>
+   <form id="kontak">
+    <input id="nama" placeholder="Nama" required>
+    <input type="email" placeholder="Email" required>
+    <textarea rows="4" placeholder="Pesan" required></textarea>
+    <button>Kirim pesan</button>
+    <p id="balas"></p>
+   </form>
+  </div>
+ </section>
+ <h2>Tim Redaksi</h2>
+ <section class="tim">
+  <div><span>IH</span><b>Ihsan</b><br><small>Pemimpin Redaksi</small></div>
+  <div><span>AR</span><b>Arsyad</b><br><small>Penulis</small></div>
+  <div><span>MU</span><b>Muhammad</b><br><small>Desainer</small></div>
+  <div><span>UD</span><b>Uddin</b><br><small>Programmer</small></div>
+ </section>
+ <h2>Pertanyaan Umum</h2>
+ <details><summary>Apakah semua berita di sini nyata?</summary><p>Berita dibuat sebagai bahan latihan ujian coding dan bukan laporan resmi.</p></details>
+ <details><summary>Bagaimana cara menyimpan berita?</summary><p>Buka sebuah berita, lalu tekan tombol Simpan. Daftar bacaanmu ada di halaman Tersimpan.</p></details>
+ <details><summary>Apakah tampilan bisa diubah jadi terang?</summary><p>Bisa. Tekan tombol bulat di pojok kanan atas navbar. Pilihanmu diingat browser.</p></details>
+</main>
+<footer id="footer"><div class="wrap">&copy; 2026 BeritaKita. Dibuat untuk Ujian Coding Kelas 11.</div></footer>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kategori | BeritaKita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kategori">
+<header id="header">
+  <div class="wrap bar">
+   <a class="logo" href="index.html">Berita<b>Kita</b></a>
+   <nav id="nav">
+    <a href="index.html">Beranda</a>
+    <a href="kategori.html" class="aktif">Kategori</a>
+    <a href="simpan.html">Tersimpan</a>
+    <a href="tentang.html">Tentang Kami</a>
+   </nav>
+   <a class="btn" href="tentang.html#kontak">Hubungi</a>
+   <button id="tema" class="ikon" aria-label="Ganti mode gelap/terang">&#9680;</button>
+   <button id="burger" class="ikon" aria-label="Buka menu">&#9776;</button>
+  </div>
+</header>
+<main class="wrap">
+ <p class="sub">Kategori</p>
+ <h1 class="besar" data-teks="Berita">Berita</h1>
+ <div id="chips"></div>
+ <input id="cari" class="pencarian" type="search" placeholder="Cari di kategori ini...">
+ <div class="alat"><span id="hasil"></span>
+  <select id="urut" class="pilih" aria-label="Urutkan"><option value="baru">Terbaru</option><option value="populer">Terpopuler</option></select></div>
+ <section id="grid" class="grid"></section>
+ <p style="text-align:center;margin-top:28px"><button id="lagi" class="btn" hidden>Muat lebih banyak</button></p>
+</main>
+<footer id="footer"><div class="wrap">&copy; 2026 BeritaKita. Dibuat untuk Ujian Coding Kelas 11.</div></footer>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

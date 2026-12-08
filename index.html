@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda | BeritaKita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Rajdhani:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header id="header">
+  <div class="wrap bar">
+   <a class="logo" href="index.html">Berita<b>Kita</b></a>
+   <nav id="nav">
+    <a href="index.html" class="aktif">Beranda</a>
+    <a href="kategori.html">Kategori</a>
+    <a href="simpan.html">Tersimpan</a>
+    <a href="tentang.html">Tentang Kami</a>
+   </nav>
+   <a class="btn" href="tentang.html#kontak">Hubungi</a>
+   <button id="tema" class="ikon" aria-label="Ganti mode gelap/terang">&#9680;</button>
+   <button id="burger" class="ikon" aria-label="Buka menu">&#9776;</button>
+  </div>
+</header>
+<main class="wrap">
+ <input id="cari" class="pencarian" type="search" placeholder="Cari berita... (tekan / untuk mencari)">
+ <p id="hasil" class="info"></p>
+ <section class="atas">
+  <div id="hero"></div>
+  <aside class="samping"><h2>Terpopuler</h2><ol id="populer"></ol></aside>
+ </section>
+ <h2>Jelajahi Kategori</h2>
+ <section id="katcepat" class="katcepat"></section>
+ <h2>Berita Terbaru</h2>
+ <section id="grid" class="grid"></section>
+ <p id="semua" style="text-align:center;margin-top:28px"><a class="btn" href="kategori.html">Lihat semua berita</a></p>
+ <section class="box langganan">
+  <h2>Dapatkan berita pilihan</h2>
+  <form id="langganan"><input id="email" type="email" placeholder="Email kamu" required><button>Berlangganan</button><p id="info-lg"></p></form>
+ </section>
+</main>
+<footer id="footer"><div class="wrap">&copy; 2026 BeritaKita. Dibuat untuk Ujian Coding Kelas 11.</div></footer>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
